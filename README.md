@@ -26,13 +26,13 @@ StarDesk resmi diunduh dan dipasang otomatis dalam **satu kali install**.
 ### Cara 1: Satu baris (paling enak)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/soeltz7fold/stardesk-ubuntu/main/bootstrap.sh | bash
+curl -fsSL https://raw.githubusercontent.com/soeltz7fold/stardesk-ubuntu-port/main/bootstrap.sh | bash
 ```
 
 ### Cara 2: Paket .deb dari halaman Releases
 
 ```bash
-# Unduh stardesk-ubuntu_0.2.0_all.deb dari https://github.com/soeltz7fold/stardesk-ubuntu/releases
+# Unduh stardesk-ubuntu_0.2.0_all.deb dari https://github.com/soeltz7fold/stardesk-ubuntu-port/releases
 sudo apt install ./stardesk-ubuntu_0.2.0_all.deb
 stardesk-ubuntu install
 stardesk-ubuntu run
@@ -41,7 +41,7 @@ stardesk-ubuntu run
 ### Cara 3: Clone manual
 
 ```bash
-git clone https://github.com/soeltz7fold/stardesk-ubuntu.git
+git clone https://github.com/soeltz7fold/stardesk-ubuntu-port.git
 cd stardesk-ubuntu
 ./install.sh
 ./run.sh

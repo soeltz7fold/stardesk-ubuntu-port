@@ -3,12 +3,12 @@ set -euo pipefail
 
 # Bootstrap satu baris untuk stardesk-ubuntu.
 #
-#   curl -fsSL https://raw.githubusercontent.com/soeltz7fold/stardesk-ubuntu/main/bootstrap.sh | bash -s -- --installer ~/Downloads/StarDesk.exe
+#   curl -fsSL https://raw.githubusercontent.com/soeltz7fold/stardesk-ubuntu-port/main/bootstrap.sh | bash -s -- --installer ~/Downloads/StarDesk.exe
 #
 # Skrip ini mengunduh repo ke ~/.local/opt/stardesk-ubuntu lalu menjalankan
 # install.sh di sana. Semua argumen diteruskan ke install.sh.
 
-REPO_URL="https://github.com/soeltz7fold/stardesk-ubuntu.git"
+REPO_URL="https://github.com/soeltz7fold/stardesk-ubuntu-port.git"
 SRC_DIR="${STARDESK_SRC_DIR:-$HOME/.local/opt/stardesk-ubuntu}"
 
 usage() {
