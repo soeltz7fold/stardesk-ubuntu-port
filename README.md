@@ -42,7 +42,7 @@ stardesk-ubuntu run
 
 ```bash
 git clone https://github.com/soeltz7fold/stardesk-ubuntu-port.git
-cd stardesk-ubuntu
+cd stardesk-ubuntu-port
 ./install.sh
 ./run.sh
 ```
